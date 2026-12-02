@@ -1,0 +1,83 @@
+[
+    {
+        "time": "190000",
+        "generators": [
+            "核二Gas2",
+            "核三Gas1"
+        ],
+        "count": 2
+    },
+    {
+        "time": "191000",
+        "generators": [
+            "核二Gas2",
+            "核三Gas1"
+        ],
+        "count": 2
+    },
+    {
+        "time": "192000",
+        "generators": [
+            "核二Gas2",
+            "核三Gas1"
+        ],
+        "count": 2
+    },
+    {
+        "time": "193000",
+        "generators": [
+            "核二Gas2",
+            "核三Gas1"
+        ],
+        "count": 2
+    },
+    {
+        "time": "194000",
+        "generators": [
+            "核三Gas1"
+        ],
+        "count": 1
+    },
+    {
+        "time": "195000",
+        "generators": [
+            "核三Gas1"
+        ],
+        "count": 1
+    },
+    {
+        "time": "200000",
+        "generators": [
+            "核三Gas1"
+        ],
+        "count": 1
+    },
+    {
+        "time": "201000",
+        "generators": [
+            "核三Gas1"
+        ],
+        "count": 1
+    },
+    {
+        "time": "202000",
+        "generators": [
+            "核三Gas1"
+        ],
+        "count": 1
+    },
+    {
+        "time": "203000",
+        "generators": [
+            "核三Gas1"
+        ],
+        "count": 1
+    },
+    {
+        "time": "204000",
+        "generators": [
+            "核三Gas1"
+        ],
+        "count": 1
+    }
+]
