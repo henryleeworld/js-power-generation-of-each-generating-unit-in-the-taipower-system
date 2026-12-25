@@ -3540,9 +3540,19 @@
     },
     {
         "date": "2026-12-23",
-        "load_low": 30427,
-        "load_high": 31800,
-        "supply_predict": 40090,
-        "comment": "115.12.23(三)19:50更新"
+        "load_low": 26500,
+        "load_high": 31984.5,
+        "supply_predict": 41699.2,
+        "comment": "115.12.23(三)23:50更新",
+        "real_load": 31984.5,
+        "real_supply": 41699.2,
+        "real_reserve_cap": 30.37
+    },
+    {
+        "date": "2026-12-24",
+        "load_low": 31661,
+        "load_high": 32000,
+        "supply_predict": 40923,
+        "comment": "115.12.24(四)11:00更新"
     }
 ]
